@@ -9,6 +9,7 @@
 * Else, create a new instance of it.
 
 ## Example Usage
+Example below is assuming you are running the method in your plugin's main class OR have an instance of such
 ```
 PhantomLib phantomLib = Bukkit.getServer().getPluginManager().getPlugin("PhantomLib);
 CommandRegister commandRegister = phantomLib.getCommandRegister();
