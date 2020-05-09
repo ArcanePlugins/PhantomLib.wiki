@@ -19,6 +19,7 @@ if(commandRegister.registerCommand(this, "rules", new RulesCommand(this))) {
   // Command was unable to be registered
   // Plugin.yml missing the command?
 }
+```
 
 ## Method Javadoc
 ```
