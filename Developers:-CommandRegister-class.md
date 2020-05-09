@@ -1,8 +1,26 @@
-The CommandRegister class contains a method to register a command only if the command is not null. It will return a boolean indicating if the command was successfully registered or not.
+# CommandRegister
 
-**Optional, but recommended:** PhantomLib already stores an instance of CommandRegister, you can access it with `PhantomLib.getCommandRegister();`.
+## About
+* The CommandRegister class contains a method to register a command only if the command is not null.
+* The `registerCommand` method will return a boolean indicating if the command was successfully registered or not.
 
-Method javadoc:
+## Accessing the class
+* **Optional, but recommended:** PhantomLib already stores an instance of CommandRegister, you can access it with `PhantomLib.getCommandRegister();`.
+* Else, create a new instance of it.
+
+## Example Usage
+```
+PhantomLib phantomLib = Bukkit.getServer().getPluginManager().getPlugin("PhantomLib);
+CommandRegister commandRegister = phantomLib.getCommandRegister();
+
+if(commandRegister.registerCommand(this, "rules", new RulesCommand(this))) {
+  // Command was registered successfuly
+} else {
+  // Command was unable to be registered
+  // Plugin.yml missing the command?
+}
+
+## Method Javadoc
 ```
 /**
      * Registers a command, first ensuring that it exists before setting its executor
