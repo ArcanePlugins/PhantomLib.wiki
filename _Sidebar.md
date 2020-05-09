@@ -1,0 +1,1 @@
+[Discord Server](https://discord.gg/69NWW6A) - you can request support or have a chat here.
