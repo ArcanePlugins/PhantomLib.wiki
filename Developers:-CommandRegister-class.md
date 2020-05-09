@@ -4,6 +4,9 @@
 * The CommandRegister class contains a method to register a command only if the command is not null.
 * The `registerCommand` method will return a boolean indicating if the command was successfully registered or not.
 
+## Link to Class
+[CommandRegister.class](https://github.com/lokka30/PhantomLib/blob/master/src/main/java/io/github/lokka30/phantomlib/classes/CommandRegister.java)
+
 ## Accessing the class
 * **Optional, but recommended:** PhantomLib already stores an instance of CommandRegister, you can access it with `PhantomLib.getCommandRegister();`.
 * Else, create a new instance of it.
