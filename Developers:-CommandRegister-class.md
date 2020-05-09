@@ -1,5 +1,7 @@
 The CommandRegister class contains a method to register a command only if the command is not null. It will return a boolean indicating if the command was successfully registered or not.
 
+**Optional, but recommended:** PhantomLib already stores an instance of CommandRegister, you can access it with `PhantomLib.getCommandRegister();`.
+
 Method javadoc:
 ```
 /**
