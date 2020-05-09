@@ -19,6 +19,7 @@ PhantomLogger.log(LogLevel.INFO, "&bHi!");
 ### Log a message with a prefix
 ```
 PhantomLogger.log(LogLevel.SEVERE, "&cWARNING PREFIX: &7", "This is a warning!");
+```
 
 ## Methods
 ```
