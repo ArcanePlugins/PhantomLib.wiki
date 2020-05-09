@@ -2,7 +2,7 @@
 * The ItemBuilder class allows you to create item stacks in only one line, saving time and clutter put into your plugin.
 
 ## Link to class
-* N/A
+* [ItemBuilder.java](https://github.com/lokka30/PhantomLib/blob/master/src/main/java/io/github/lokka30/phantomlib/classes/ItemBuilder.java)
 
 ## Accessing the Class
 * Simply create a new `ItemBuilder` instance when you need it.
